@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Act1",
+      "type": "dart",
+      "request": "launch",
+      "program": "Act1/main.dart"
+    },
+    {
+      "name": "Run Act2",
+      "type": "dart",
+      "request": "launch",
+      "program": "Act2/main.dart"
+    }
+  ]
+}
